@@ -1,6 +1,6 @@
 # Cheese Run — Snake and Mouse Game
 
-The public website for Cheese Run, an Android game from LV Life. It is a static site published with GitHub Pages.
+The public website for Cheese Run, an Android game from LV Lifestyle Studio. It is a static site published with GitHub Pages.
 
 - [Website](https://parimalnarayan.github.io/Cheese-Run---Snake-and-Mouse-Game/)
 - [Privacy policy](https://parimalnarayan.github.io/Cheese-Run---Snake-and-Mouse-Game/privacy.html)

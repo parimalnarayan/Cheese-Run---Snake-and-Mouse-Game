@@ -11,3 +11,16 @@
     corner-shape: squircle;
   }
 }
+
+/* Homepage article and FAQ */
+.hero-copy h1{font-size:clamp(2.8rem,5vw,4.5rem)}
+.long-copy{max-width:850px}
+.long-copy li,.split-copy li{margin-bottom:12px;color:#465e53}
+.faq-list{display:grid;gap:12px;margin-top:32px}
+.faq-item{padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.faq-item summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.faq-item p{margin:14px 0 0;color:var(--muted)}
+.faq-item a{color:#166c4d}
+@supports (corner-shape: squircle){.faq-item{corner-shape:squircle}}
+
+.hero-extra{margin-top:24px}
